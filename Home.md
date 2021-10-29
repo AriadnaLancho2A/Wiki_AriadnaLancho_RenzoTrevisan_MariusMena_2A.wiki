@@ -10,7 +10,7 @@ LA BUENA GEOLOGÍA
 
 | GEODAS | HULLA |
 |--------|-------|
-|![alt text][Geoda] | ![alt text][Hulla] |
+|[![alt text][Geoda]](LAHULLA) | ![alt text][Hulla] |
 
 
 
