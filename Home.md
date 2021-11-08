@@ -8,9 +8,15 @@ LA BUENA GEOLOGÍA
 > Si tienes problemas, no hay nada mejor para solucionarlos que una buena Vulcanita.
 -Mark Zuckerberg
 
-| GEODAS | HULLA |
+Hay muchos tipos de piedras en el mundo, en esta pequeña wiki les presentamos tres tipos diferentes.
+
+| LAS GEODAS | LAS HULLAS |
 |--------|-------|
 |[![alt text][Geoda]](LasGeodas) | [![alt text][Hulla]](LAHULLA) |
+
+
+
+
 
 
 
