@@ -13,5 +13,3 @@ Las Geodas se caracterizan por ser cavidades rocosas forradas internamente por d
 
 
 [Home Page](Home)
----
-
