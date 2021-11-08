@@ -12,3 +12,6 @@ Las Geodas se caracterizan por ser cavidades rocosas forradas internamente por d
 | ![][FalsaGeoda] <br/> Esta es una falsa Geoda de galena.| ![][Thomsonita] <br/> Thomsonita, Rendija alpina.| ![][Perimorfosis] <br/> Esta es una Geoda que esta en estado <br/> de perimorfosis dentro de una ágata. | ![][Celestita] <br/> Geoda Celestita encontrada <br/> en Madagascar. |
 
 
+[Home Page](Home)
+---
+
