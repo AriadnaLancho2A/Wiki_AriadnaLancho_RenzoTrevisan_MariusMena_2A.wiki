@@ -14,7 +14,7 @@ Hay muchos tipos de piedras en el mundo, en esta pequeña wiki les presentamos t
 
 | LAS GEODAS | LAS HULLAS | LAS ALEJANDRITAS |
 |--------|-------|-------|
-|[![alt text][Geoda]](LasGeodas) | [![alt text][Hulla]](LAHULLA) | [![alt text][Alejandritas]](LAHULLA)
+|[![alt text][Geoda]](LasGeodas) | [![alt text][Hulla]](LasHullas) | [![alt text][Alejandritas]](LasAlejandritas)
 
 
 Y hasta aquí el lista mundial de piedras, como hemos dicho previamente solo existen estas 3.
