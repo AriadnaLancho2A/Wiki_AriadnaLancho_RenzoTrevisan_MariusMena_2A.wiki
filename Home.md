@@ -5,17 +5,19 @@ LA BUENA GEOLOGÍA
 
 [Hulla]: https://sites.google.com/site/lenguadeismael/_/rsrc/1456662803939/contenidos-de-ortografia/expresiones-de-dificultad/homofonas/hulla---huya/hulla.jpg "Hullas Page"
 
+[Alejandritas]:https://lh3.googleusercontent.com/proxy/HMbZYBPRf6hCWstVouK6NEgcaVO3YJSMA6YwnPHb4zwuRiz6ztSRh9J44dl92jOGUDZNpyAhy6u_GVRpC1Z2zHdLyFfjRfrfHaJMoqaxQ8_NaWCKMmprXkVVO4lb1cYjioDxRCky "Alejandritas Page"
+
 > Si tienes problemas, no hay nada mejor para solucionarlos que una buena Vulcanita.
 -Mark Zuckerberg
 
 Hay muchos tipos de piedras en el mundo, en esta pequeña wiki les presentamos tres tipos diferentes.
 
-| LAS GEODAS | LAS HULLAS |
-|--------|-------|
-|[![alt text][Geoda]](LasGeodas) | [![alt text][Hulla]](LAHULLA) |
+| LAS GEODAS | LAS HULLAS | LAS ALEJANDRITAS |
+|--------|-------|-------|
+|[![alt text][Geoda]](LasGeodas) | [![alt text][Hulla]](LAHULLA) | [![alt text][Alejandritas]](LAHULLA)
 
 
-
+Y hasta aquí el lista mundial de piedras, como hemos dicho previamente solo existen estas 3.
 
 
 
